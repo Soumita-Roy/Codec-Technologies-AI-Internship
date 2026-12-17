@@ -1,25 +1,25 @@
-# Codec-Technologies-AI-Internship1-Month Artificial Intelligence Internship — Codec Technologies
+# Codec-Technologies-AI-Internship1-Month Artificial Intelligence Internship — Codec TechnologiesCodec Technologies — 1-Month AI Internship
 
-This repository contains the completed machine learning projects for my 1-Month Artificial Intelligence Internship at Codec Technologies.
+This repository contains two completed machine learning projects submitted for my 1-Month Artificial Intelligence Internship at Codec Technologies.
 
-Projects Included
+Completed Projects
 
 
-1. Spam Email Classifier (Spam_Email_Classifier.ipynb)
+1. Spam Email Classifier (Spam_Email_Classifier_ipynb.ipynb)
 
-• Objective: Classify email and text messages as either Spam or Not Spam (Ham).
-• Technique: Natural Language Processing (NLP) using CountVectorizer and Multinomial Naive Bayes.
-• Highlights: Converts text messages into word-frequency vectors, trains a classification model, evaluates accuracy and precision/recall metrics, and tests predictions on custom email samples.
+• Goal: Identify whether an email or message is Spam or Not Spam (Ham).
+• Method: Natural Language Processing (NLP) using CountVectorizer and Multinomial Naive Bayes.
+• Key Features: Vectorizes text into word counts, trains and evaluates the classifier, and tests predictions on custom email samples.
 
 2. Customer Churn Prediction (Customer_Churn_Prediction.ipynb)
 
-• Objective: Predict whether a customer is likely to leave (churn) or stay with a service based on account usage and contract details.
-• Technique: Supervised Classification using Random Forest Classifier.
-• Highlights: Analyzes customer tenure, monthly charges, support calls, and contract types to identify churn risk and predict outcomes for new customer profiles.
+• Goal: Predict whether a customer will stay with a service or leave (churn).
+• Method: Supervised classification using a Random Forest Classifier.
+• Key Features: Evaluates customer tenure, monthly charges, support calls, and contract types to predict churn risk for new customer profiles.
 
-Tools & Libraries Used
+Tools & Libraries
 
-• Environment: Google Colab (Python 3)
+• Platform: Google Colab (Python 3)
 • Libraries: pandas, scikit-learn
 
 Author
